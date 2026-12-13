@@ -86,10 +86,10 @@ across healthcare, legal tech, logistics, e-commerce, and media.
 <p align="center">
 <img src="https://img.shields.io/badge/Contributions-1740-blue?style=flat&logo=github"/>
 <img src="https://img.shields.io/badge/Commits-33-brightgreen?style=flat&logo=github"/>
-<img src="https://img.shields.io/badge/Current%20Streak-3%20days-orange?style=flat&logo=github"/>
+<img src="https://img.shields.io/badge/Current%20Streak-0%20days-orange?style=flat&logo=github"/>
 <img src="https://img.shields.io/badge/Longest%20Streak-9%20days-red?style=flat&logo=github"/>
 </p>
-<p align="center"><sub>last updated 2026-12-12</sub></p>
+<p align="center"><sub>last updated 2026-12-13</sub></p>
 <!--COMBINED-STATS:END-->
 
 ## 📌 Featured Repos
